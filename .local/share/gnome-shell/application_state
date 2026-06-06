@@ -2,12 +2,12 @@
 <application-state>
   <context id="">
     <application id="snap-store_snap-store.desktop" score="3.75" last-seen="1780698335"/>
-    <application id="org.gnome.Nautilus.desktop" score="13096.158203125" last-seen="1780707193"/>
-    <application id="firefox_firefox.desktop" score="7215.5546875" last-seen="1780707193"/>
-    <application id="org.gnome.Terminal.desktop" score="520" last-seen="1780706894"/>
+    <application id="org.gnome.Nautilus.desktop" score="13098.158203125" last-seen="1780708946"/>
+    <application id="firefox_firefox.desktop" score="7359.5546875" last-seen="1780709014"/>
+    <application id="org.gnome.Terminal.desktop" score="576" last-seen="1780708841"/>
     <application id="code_code.desktop" score="37" last-seen="1780701934"/>
     <application id="xdg-desktop-portal-gnome.desktop" score="0" last-seen="1780693557"/>
     <application id="update-manager.desktop" score="0" last-seen="1780685705"/>
-    <application id="org.gnome.TextEditor.desktop" score="86.25" last-seen="1780704083"/>
+    <application id="org.gnome.TextEditor.desktop" score="115.25" last-seen="1780709019"/>
   </context>
 </application-state>

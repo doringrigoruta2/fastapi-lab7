@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionar Sarcini - Aplicație</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+        .app-container { max-width: 800px; margin: 40px auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">📝 Gestionar Sarcini</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link active" href="/">Aplicație</a>
+                <a class="nav-link" href="/about">Despre Mine</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container app-container">
+        <h2 class="text-center mb-4">Lista Mea de Sarcini</h2>
+        <p class="text-center text-muted">Interfața principală a aplicației.</p>
+        
+        <div class="alert alert-info text-center">
+            Aplicația este conectată cu succes la backend-ul FastAPI pe Vercel!
+        </div>
+    </div>
+
+    <script>
+        // AICI este pus corect codul cerut de laborator:
+        const API = "";
+
+        // Funcție exemplu pentru verificarea conexiunii cu backend-ul
+        async function verificaBackend() {
+            try {
+                const raspuns = await fetch(`${API}/healthz`);
+                const date = await raspuns.json();
+                console.log("Status backend:", date);
+            } catch (eroare) {
+                console.error("Eroare conexiune:", eroare);
+            }
+        }
+
+        // Rulăm funcția la încărcarea paginii
+        verificaBackend();
+    </script>
+</body>
+</html>

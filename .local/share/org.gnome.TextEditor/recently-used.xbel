@@ -3,65 +3,74 @@
       xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
       xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
 >
-  <bookmark href="file:///home/vboxuser/requirements.txt" added="2026-03-16T17:27:00.843388Z" modified="2026-06-06T00:53:50.241677Z" visited="2026-06-05T22:38:26.886130Z">
+  <bookmark href="file:///home/vboxuser/requirements.txt" added="2026-03-16T17:27:00.843388Z" modified="2026-06-06T01:28:05.251586Z" visited="2026-06-05T22:38:26.886130Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T00:53:50.241676Z" count="207"/>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:28:05.251586Z" count="229"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/vboxuser/main.py" added="2026-03-16T17:31:20.645334Z" modified="2026-06-06T00:53:50.241682Z" visited="2026-06-05T22:38:27.089962Z">
+  <bookmark href="file:///home/vboxuser/main.py" added="2026-03-16T17:31:20.645334Z" modified="2026-06-06T01:28:05.251581Z" visited="2026-06-05T22:38:27.089962Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T00:53:50.241681Z" count="190"/>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:28:05.251581Z" count="212"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/vboxuser/index.html" added="2026-06-05T20:17:37.331863Z" modified="2026-06-06T00:53:50.241678Z" visited="2026-06-05T22:38:26.985871Z">
+  <bookmark href="file:///home/vboxuser/index.html" added="2026-06-05T20:17:37.331863Z" modified="2026-06-06T01:28:05.251585Z" visited="2026-06-05T22:38:26.985871Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T00:53:50.241678Z" count="55"/>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:28:05.251584Z" count="77"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/vboxuser/.env" added="2026-06-05T22:39:21.287435Z" modified="2026-06-06T00:53:50.241673Z" visited="2026-06-05T22:39:17.598027Z">
+  <bookmark href="file:///home/vboxuser/.env" added="2026-06-05T22:39:21.287435Z" modified="2026-06-06T01:28:05.251580Z" visited="2026-06-05T22:39:17.598027Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T00:53:50.241671Z" count="23"/>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:28:05.251579Z" count="45"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/vboxuser/render.yaml" added="2026-06-05T22:40:34.229568Z" modified="2026-06-06T00:53:50.241680Z" visited="2026-06-05T22:40:31.333933Z">
+  <bookmark href="file:///home/vboxuser/render.yaml" added="2026-06-05T22:40:34.229568Z" modified="2026-06-06T01:28:05.251576Z" visited="2026-06-05T22:40:31.333933Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T00:53:50.241680Z" count="19"/>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:28:05.251574Z" count="41"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/vboxuser/.gitignore" added="2026-06-05T23:57:47.254800Z" modified="2026-06-06T00:53:50.241684Z" visited="2026-06-05T23:57:43.614795Z">
+  <bookmark href="file:///home/vboxuser/.gitignore" added="2026-06-05T23:57:47.254800Z" modified="2026-06-06T01:28:05.251588Z" visited="2026-06-05T23:57:43.614795Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T00:53:50.241683Z" count="12"/>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:28:05.251588Z" count="34"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/vboxuser/vercel.json" added="2026-06-05T23:59:06.233643Z" modified="2026-06-06T00:53:50.241686Z" visited="2026-06-05T23:59:02.862047Z">
+  <bookmark href="file:///home/vboxuser/vercel.json" added="2026-06-05T23:59:06.233643Z" modified="2026-06-06T01:28:05.251590Z" visited="2026-06-05T23:59:02.862047Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <bookmark:applications>
-          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T00:53:50.241685Z" count="7"/>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:28:05.251590Z" count="29"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/vboxuser/static/about.html" added="2026-06-06T01:18:53.403088Z" modified="2026-06-06T01:28:05.251583Z" visited="2026-06-06T01:18:49.506358Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:28:05.251583Z" count="13"/>
         </bookmark:applications>
       </metadata>
     </info>

@@ -1,15 +1,16 @@
 {
   "functions": {
-    "api/index.py": {
+    "main.py": {
       "excludeFiles": "(.venv/**|venv/**|env/**|*.db)"
     }
   },
   "rewrites": [
-    { "source": "/inregistrare", "destination": "/index.py" },
-    { "source": "/autentificare", "destination": "/index.py" },
-    { "source": "/sarcini", "destination": "/index.py" },
-    { "source": "/sarcini/(.*)", "destination": "/index.py" },
-    { "source": "/healthz", "destination": "/aindex.py" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/inregistrare", "destination": "main.py" },
+    { "source": "/autentificare", "destination": "main.py" },
+    { "source": "/sarcini", "destination": "main.py" },
+    { "source": "/sarcini/(.*)", "destination": "main.py" },
+    { "source": "/healthz", "destination": "main.py" },
+    { "source": "/about", "destination": "static/about.html" },
+    { "source": "/(.*)", "destination": "static/index.html" }
   ]
 }

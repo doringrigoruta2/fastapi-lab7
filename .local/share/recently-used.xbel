@@ -3,12 +3,12 @@
       xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
       xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
 >
-  <bookmark href="file:///home/vboxuser/requirements.txt" added="2026-03-16T17:26:57.784453Z" modified="2026-06-05T22:38:25.896382Z" visited="2026-03-16T17:26:57.784454Z">
+  <bookmark href="file:///home/vboxuser/requirements.txt" added="2026-03-16T17:26:57.784453Z" modified="2026-06-06T01:22:01.625463Z" visited="2026-03-16T17:26:57.784454Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/plain"/>
         <bookmark:applications>
-          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-06-05T22:38:25.896379Z" count="4"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-06-06T01:22:01.625458Z" count="5"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -263,6 +263,16 @@
         <bookmark:applications>
           <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-05T23:59:02.523087Z" count="1"/>
           <bookmark:application name="org.gnome.Nautilus" exec="&apos;/snap/bin/firefox %u&apos;" modified="2026-06-06T00:53:10.281955Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/vboxuser/static/about.html" added="2026-06-06T01:18:49.133054Z" modified="2026-06-06T01:18:49.133061Z" visited="2026-06-06T01:18:49.133055Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/html"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:18:49.133058Z" count="1"/>
         </bookmark:applications>
       </metadata>
     </info>

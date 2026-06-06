@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="chrome://global/skin/design-system/tokens-brand.css">
     <link rel="stylesheet" href="chrome://newtab/content/css/activity-stream.css" />
   </head>
-  <!-- Cached: Sat, 06 Jun 2026 00:56:45 GMT -->
+  <!-- Cached: Sat, 06 Jun 2026 01:24:10 GMT -->
   <body class="activity-stream">
     <div id="header-asrouter-container" role="presentation"></div>
     <div id="root">
@@ -2415,7 +2415,7 @@ window.__STARTUP_STATE__ = {
 	},
 	"Weather": {
 		"initialized": true,
-		"lastUpdated": 1780707100820,
+		"lastUpdated": 1780708444572,
 		"query": "",
 		"suggestions": [
 			{
@@ -2428,8 +2428,8 @@ window.__STARTUP_STATE__ = {
 				"region_code": "Romania",
 				"current_conditions": {
 					"url": "https://www.accuweather.com/en/ro/suceava/275836/current-weather/275836?lang=en-us&partner=web_mozilla_adc",
-					"summary": "Light rain",
-					"icon_id": 12,
+					"summary": "Cloudy",
+					"icon_id": 7,
 					"temperature": {
 						"c": 18,
 						"f": 64
@@ -2447,7 +2447,7 @@ window.__STARTUP_STATE__ = {
 						"f": 61
 					}
 				},
-				"request_id": "fbc640f02f6c43399d3b911fa9264003",
+				"request_id": "0861291601f2491bbf74d3ce845cf366",
 				"source": "merino"
 			}
 		],
@@ -2540,4 +2540,4 @@ window.__STARTUP_STATE__ = {
 	}
 };
 
-ÃÓ{AÐÝÃ           j#pMI‘Î]ÿÿÿÿ       :about:home alt-data 1;79136,script version 20260602011350  6Ž
+âLt„a*€Ù           j#vºI‘ÒÑÿÿÿÿ       :about:home alt-data 1;79136,script version 20260602011350  6‰
