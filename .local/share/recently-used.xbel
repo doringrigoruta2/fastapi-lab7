@@ -3,22 +3,22 @@
       xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
       xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
 >
-  <bookmark href="file:///home/vboxuser/requirements.txt" added="2026-03-16T17:26:57.784453Z" modified="2026-06-06T01:22:01.625463Z" visited="2026-03-16T17:26:57.784454Z">
+  <bookmark href="file:///home/vboxuser/requirements.txt" added="2026-03-16T17:26:57.784453Z" modified="2026-06-06T02:20:54.306233Z" visited="2026-03-16T17:26:57.784454Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/plain"/>
         <bookmark:applications>
-          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-06-06T01:22:01.625458Z" count="5"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-06-06T02:20:54.306232Z" count="7"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/vboxuser/main.py" added="2026-03-16T17:31:17.485791Z" modified="2026-06-05T19:35:57.882579Z" visited="2026-03-16T17:31:17.485792Z">
+  <bookmark href="file:///home/vboxuser/main.py" added="2026-03-16T17:31:17.485791Z" modified="2026-06-06T01:50:15.231062Z" visited="2026-03-16T17:31:17.485792Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/x-python"/>
         <bookmark:applications>
-          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-06-05T19:35:57.882576Z" count="3"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-06-06T01:50:15.231023Z" count="4"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -273,6 +273,34 @@
         <mime:mime-type type="text/html"/>
         <bookmark:applications>
           <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-06-06T01:18:49.133058Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/vboxuser/static/index.html" added="2026-06-06T01:33:11.304462Z" modified="2026-06-06T02:05:45.845943Z" visited="2026-06-06T01:33:11.304464Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/html"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;/snap/bin/firefox %u&apos;" modified="2026-06-06T02:05:45.845939Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/vboxuser/Pictures/Screenshots/Screenshot%20from%202026-06-06%2002-26-37.png" added="2026-06-06T02:26:37.912093Z" modified="2026-06-06T02:26:37.912096Z" visited="2026-06-06T02:26:37.912094Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-06T02:26:37.912094Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/vboxuser/Pictures/Screenshots/Screenshot%20from%202026-06-06%2002-34-06.png" added="2026-06-06T02:34:06.798475Z" modified="2026-06-06T02:34:06.798477Z" visited="2026-06-06T02:34:06.798475Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-06T02:34:06.798475Z" count="1"/>
         </bookmark:applications>
       </metadata>
     </info>

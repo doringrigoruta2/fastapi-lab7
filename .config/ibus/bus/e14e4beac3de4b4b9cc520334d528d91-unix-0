@@ -3,5 +3,5 @@
 # ibus session bus with the below address.
 # If the IBUS_ADDRESS environment variable is set, it will
 # be used rather than this file.
-IBUS_ADDRESS=unix:path=/home/vboxuser/.cache/ibus/dbus-jeNhYYs7,guid=b3d178f153bd06c3ba66644b6a233815
-IBUS_DAEMON_PID=2207
+IBUS_ADDRESS=unix:path=/home/vboxuser/.cache/ibus/dbus-2roEQRif,guid=ca4e7fb67bf9bea4eef1c8126a2383b2
+IBUS_DAEMON_PID=2331

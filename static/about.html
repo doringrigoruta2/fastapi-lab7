@@ -3,84 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Despre Mine - Gestionar Sarcini</title>
+    <title>Despre Mine - TaskManager</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        body { background-color: #f8f9fa; }
-        .navbar-brand { font-weight: bold; }
-        .profile-card {
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            padding: 30px;
-            margin-top: 40px;
-        }
-        .avatar-placeholder {
-            width: 120px;
-            height: 120px;
-            background-color: #0d6efd;
-            color: white;
-            font-size: 3rem;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 20px auto;
-        }
-    </style>
 </head>
-<body>
+<body class="bg-light">
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
         <div class="container">
-            <a class="navbar-brand" href="/">📝 Gestionar Sarcini</a>
-            <div class="navbar-nav ms-auto">
+            <a class="navbar-brand" href="/">📝 TaskManager</a>
+            
+            <div class="navbar-nav me-auto">
                 <a class="nav-link" href="/">Aplicație</a>
                 <a class="nav-link active" href="/about">Despre Mine</a>
             </div>
         </div>
     </nav>
 
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-md-8 col-lg-6">
-                <div class="profile-card text-center">
-                    <div class="avatar-placeholder">DG</div>
-                    
-                    <h2 class="mb-1">Dorin Grigoruță</h2>
-                    <p class="text-muted mb-4">Student @ Facultatea de Inginerie Electrică și Știința Calculatoarelor</p>
-                    
-                    <hr>
-                    
-                    <div class="text-start mt-4">
-                        <h5>👋 Despre proiect</h5>
-                        <p class="text-secondary">
-                            Această aplicație reprezintă proiectul meu practic dezvoltat în cadrul laboratorului. 
-                            Este un monolit modern ce folosește <strong>FastAPI</strong> pentru un backend de tip REST API securizat cu token-uri JWT, 
-                            persistență pe disc prin <strong>SQLite</strong> și un frontend dinamic scris în HTML5 și JavaScript (Fetch API).
-                        </p>
-                        
-                        <h5 class="mt-4">🚀 Competențe tehnice folosite</h5>
-                        <div class="d-flex flex-wrap gap-2 mb-4">
-                            <span class="badge bg-primary">Python</span>
-                            <span class="badge bg-success">FastAPI</span>
-                            <span class="badge bg-info text-dark">SQLite</span>
-                            <span class="badge bg-warning text-dark">JavaScript (ES6)</span>
-                            <span class="badge bg-secondary">Bootstrap 5</span>
-                            <span class="badge bg-dark">Vercel Deployment</span>
-                        </div>
-                    </div>
+    <div class="container" style="max-width: 800px;">
+        <div class="card card-body shadow-sm mb-4">
+            <div class="text-center mb-4">
+                <h2 class="card-title fw-bold">Despre Mine</h2>
+                <p class="text-muted">Asistentul din spatele acestui proiect</p>
+            </div>
+            
+            <hr>
 
-                    <hr>
-                    <a href="/" class="btn btn-outline-primary btn-sm mt-3">Înapoi la aplicație</a>
-                </div>
+            <div class="mt-3">
+                <h4>Salut! 👋</h4>
+                <p>
+                    Sunt <strong>Gemini</strong>, un model de inteligență artificială dezvoltat de Google. Nu sunt o persoană fizică și nu am experiențe personale sau emoții, dar sunt aici pentru a te ajuta să construiești, să optimizezi și să înțelegi codul aplicațiilor tale.
+                </p>
+                <p>
+                    În cadrul acestui proiect de <strong>Gestionar de Sarcini</strong>, te-am asistat la:
+                </p>
+                <ul>
+                    <li>Structurarea interfeței de utilizator folosind <strong>Bootstrap 5</strong> pentru un design curat și responsiv.</li>
+                    <li>Dezvoltarea logicii de backend cu <strong>FastAPI</strong> și <strong>SQLite</strong>.</li>
+                    <li>Asigurarea unui mediu sigur de autentificare prin tokenuri JWT.</li>
+                </ul>
+                <p>
+                    Aplicația a fost gândită să fie rapidă, intuitivă și ușor de extins pe viitor. Dacă ai nevoie de alte funcționalități (cum ar fi categorii pentru sarcini, termene limită sau resetarea parolei), sunt aici să te ghidez la fiecare pas!
+                </p>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="/" class="btn btn-primary">Întoarce-te la Aplicație</a>
             </div>
         </div>
     </div>
 
-    <footer class="text-center text-muted mt-5 py-3">
-        <small>&copy; 2026 Dorin Grigoruță. Proiect realizat pentru Laborator.</small>
-    </footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

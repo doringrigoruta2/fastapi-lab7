@@ -1,7 +1,2 @@
-.env
-*.db
+sarcini.db
 __pycache__/
-.vercel/
-.venv/
-venv/
-env/
